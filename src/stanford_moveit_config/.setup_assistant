@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: forward_kinematics
+    relative_path: urdf/stanford.urdf
+  srdf:
+    relative_path: config/RRP.srdf
+  package_settings:
+    author_name: Saud
+    author_email: shsaud@mun.ca
+    generated_timestamp: 1775843414
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

@@ -1,0 +1,5 @@
+# Request: The target position and orientation in the World frame
+geometry_msgs/Pose goal_pose
+---
+# Response: Confirmation of completion
+bool success
