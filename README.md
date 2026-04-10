@@ -68,3 +68,6 @@ Then in a new terminal, run the following command to test the trajectory generat
 To showcase the MoveIt! motion planning environment:
 
     ros2 launch stanford_moveit_config demo.launch.py
+
+
+Repository link: https://github.com/shsaud25/COMP3766_final_project/tree/Final-Project
